@@ -1,0 +1,41 @@
+[
+  {
+    "speaker": "Alice",
+    "startTime": 0,
+    "endTime": 5,
+    "content": "Hello everyone, welcome to our story.",
+    "aggregated_eplk": { "ethos": 0.7, "pathos": 0.5, "logos": 0.6, "kairos": 0.8 },
+    "stateful_analysis": {
+      "stateful_demographics": { "age": "30", "role": "Host" },
+      "stateful_psychographics": { "interests": "Storytelling" },
+      "stateful_environment": { "location": "Studio" },
+      "stateful_mental_metabolism": { "focus": "High" }
+    }
+  },
+  {
+    "speaker": "Narrator",
+    "startTime": 5,
+    "endTime": 12,
+    "content": "The lights dimmed and the audience waited in silence."
+  },
+  {
+    "speaker": "Bob",
+    "startTime": 12,
+    "endTime": 20,
+    "content": "It’s time to begin our performance.",
+    "aggregated_eplk": { "ethos": 0.6, "pathos": 0.7, "logos": 0.5, "kairos": 0.6 },
+    "stateful_analysis": {
+      "stateful_demographics": { "age": "28", "role": "Performer" },
+      "stateful_psychographics": { "interests": "Acting" },
+      "stateful_environment": { "location": "Stage" },
+      "stateful_mental_metabolism": { "focus": "Medium" }
+    }
+  },
+  {
+    "speaker": "Alice",
+    "startTime": 20,
+    "endTime": 25,
+    "content": "Let’s take the audience on a journey.",
+    "aggregated_eplk": { "ethos": 0.8, "pathos": 0.6, "logos": 0.7, "kairos": 0.7 }
+  }
+]

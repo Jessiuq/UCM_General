@@ -1,0 +1,242 @@
+[
+  {
+    "turn": 1,
+    "speaker": "Maya",
+    "startTime": 0.0,
+    "endTime": 3.6,
+    "content": "Did you finish wiring the sensor board? The demo is in two hours.",
+    "aggregated_eplk": {
+      "ethos": 0.62,
+      "pathos": 0.28,
+      "logos": 0.58,
+      "kairos": 0.74
+    },
+    "explanation": "Maya is task-focused and time-aware, balancing credibility and reasoning with moderate urgency.",
+    "stateful_analysis": {
+      "stateful_persona": {
+        "value": "organized, supportive peer"
+      },
+      "stateful_environment": {
+        "time": "morning",
+        "location": "engineering lab",
+        "visual_stimulus": "breadboard, jumper wires, oscilloscope",
+        "audible_stimulus": "fans, quiet chatter",
+        "olfactory_stimulus": "solder flux",
+        "tactile_stimulus": "warm soldering iron handle",
+        "gustatory_stimulus": "coffee aftertaste",
+        "dialogue_typology_internal": "compelling",
+        "dialogue_typology_external": "compelling",
+        "people_typology": "classmates",
+        "object_typology": "electronics tools"
+      },
+      "stateful_demographics": {
+        "life_stage": "college",
+        "race": "unspecified",
+        "permanent_disabilities": false,
+        "gender": "female",
+        "geography": "USA",
+        "language": "English",
+        "sexuality": "unspecified",
+        "religion": "unspecified",
+        "education": "undergraduate",
+        "income": "student",
+        "marital_status": "single",
+        "occupation": "student"
+      },
+      "stateful_psychographics": {
+        "extroversion_introversion": "ambivert",
+        "enneagram_motivations": "competence, reliability",
+        "enneagram_desires": "mastery",
+        "enneagram_fears": "letting team down",
+        "perfectionism_type": "adaptive",
+        "identity_typology": "resolver"
+      },
+      "stateful_mental_metabolism": {
+        "fatigue": 0.3,
+        "anxiety": 0.25,
+        "inebriation": 0.0,
+        "delusion": 0.0,
+        "focus": 0.75,
+        "emotional_valence": 0.4,
+        "stress": 0.35,
+        "distraction": 0.2,
+        "system_1_usage": 0.45,
+        "system_2_usage": 0.55,
+        "planning": 0.7,
+        "monitoring": 0.7,
+        "evaluating": 0.6,
+        "self_confidence": 0.7,
+        "self_esteem": 0.65,
+        "physiological_needs": 0.6,
+        "safety_needs": 0.9,
+        "love_belonging_needs": 0.7,
+        "self_esteem_needs": 0.7,
+        "self_actualization_needs": 0.6,
+        "ethophilia_ethophobia": "ethophilia",
+        "pathophilia_pathophobia": "pathoneutral",
+        "logophilia_logophobia": "logophilia",
+        "agentic_operation": "plan",
+        "knowledge_typology": "procedural",
+        "argument_typology": "premise",
+        "claim_typology": "instruction",
+        "perceived_validity": "valid",
+        "conviction_confidence_decay": 0.08
+      }
+    }
+  },
+  {
+    "turn": 2,
+    "speaker": "Leo",
+    "startTime": 3.6,
+    "endTime": 8.0,
+    "content": "Almost. The I2C lines were noisy, but I swapped the pull-ups. Can you re-run the test script?",
+    "aggregated_eplk": {
+      "ethos": 0.56,
+      "pathos": 0.22,
+      "logos": 0.64,
+      "kairos": 0.68
+    },
+    "explanation": "Leo provides a concrete fix and asks for verification, emphasizing logic and timing.",
+    "stateful_analysis": {
+      "stateful_persona": {
+        "value": "hands-on debugger"
+      },
+      "stateful_environment": {
+        "time": "morning",
+        "location": "engineering lab",
+        "visual_stimulus": "logic analyzer traces",
+        "audible_stimulus": "keystrokes",
+        "olfactory_stimulus": "coffee",
+        "tactile_stimulus": "keyboard",
+        "gustatory_stimulus": "none",
+        "dialogue_typology_internal": "compelling",
+        "dialogue_typology_external": "compelling",
+        "people_typology": "project teammates",
+        "object_typology": "MCU board"
+      },
+      "stateful_demographics": {
+        "life_stage": "college",
+        "race": "unspecified",
+        "permanent_disabilities": false,
+        "gender": "male",
+        "geography": "USA",
+        "language": "English",
+        "sexuality": "unspecified",
+        "religion": "unspecified",
+        "education": "undergraduate",
+        "income": "student",
+        "marital_status": "single",
+        "occupation": "student"
+      },
+      "stateful_psychographics": {
+        "extroversion_introversion": "introvert",
+        "enneagram_motivations": "problem-solving",
+        "enneagram_desires": "competence",
+        "enneagram_fears": "wasting time",
+        "perfectionism_type": "technical",
+        "identity_typology": "resolver"
+      },
+      "stateful_mental_metabolism": {
+        "fatigue": 0.35,
+        "anxiety": 0.2,
+        "inebriation": 0.0,
+        "delusion": 0.0,
+        "focus": 0.8,
+        "emotional_valence": 0.45,
+        "stress": 0.3,
+        "distraction": 0.15,
+        "system_1_usage": 0.4,
+        "system_2_usage": 0.6,
+        "planning": 0.6,
+        "monitoring": 0.75,
+        "evaluating": 0.7,
+        "self_confidence": 0.72,
+        "self_esteem": 0.68,
+        "physiological_needs": 0.55,
+        "safety_needs": 0.9,
+        "love_belonging_needs": 0.65,
+        "self_esteem_needs": 0.7,
+        "self_actualization_needs": 0.6,
+        "ethophilia_ethophobia": "ethoneutral",
+        "pathophilia_pathophobia": "pathoneutral",
+        "logophilia_logophobia": "logophilia",
+        "agentic_operation": "diagnose",
+        "knowledge_typology": "procedural",
+        "argument_typology": "evidence",
+        "claim_typology": "fact",
+        "perceived_validity": "valid",
+        "conviction_confidence_decay": 0.12
+      }
+    }
+  },
+  {
+    "turn": 3,
+    "speaker": "Maya",
+    "content": "Running now. Also, can we add a status LED for error codes? Might save us during the live demo.",
+    "aggregated_eplk": {
+      "ethos": 0.58,
+      "pathos": 0.32,
+      "logos": 0.62,
+      "kairos": 0.7
+    },
+    "explanation": "Maya proposes a practical safeguard with moderate urgency.",
+    "startTime": 8.0,
+    "endTime": 15.12
+  },
+  {
+    "turn": 4,
+    "speaker": "Leo",
+    "content": "Yeah, I\u2019ll map blink patterns to the firmware. Short-long for I2C, triple-blink for sensor timeout.",
+    "aggregated_eplk": {
+      "ethos": 0.54,
+      "pathos": 0.25,
+      "logos": 0.66,
+      "kairos": 0.66
+    },
+    "explanation": "Leo translates the idea into a concrete implementation pattern.",
+    "startTime": 15.12,
+    "endTime": 20.74
+  },
+  {
+    "turn": 5,
+    "speaker": "Maya",
+    "content": "Nice. The test script passes now. Can you tape the battery pack? It keeps sliding off the mount.",
+    "aggregated_eplk": {
+      "ethos": 0.6,
+      "pathos": 0.3,
+      "logos": 0.55,
+      "kairos": 0.65
+    },
+    "explanation": "She confirms progress and requests a quick physical fix.",
+    "startTime": 20.74,
+    "endTime": 27.49
+  },
+  {
+    "turn": 6,
+    "speaker": "Leo",
+    "content": "On it. After the demo, let\u2019s refactor the driver into a class. It\u2019s getting messy.",
+    "aggregated_eplk": {
+      "ethos": 0.52,
+      "pathos": 0.2,
+      "logos": 0.7,
+      "kairos": 0.5
+    },
+    "explanation": "He plans a maintainability improvement with moderate urgency.",
+    "startTime": 27.49,
+    "endTime": 33.11
+  },
+  {
+    "turn": 7,
+    "speaker": "Maya",
+    "content": "Deal. Also we should document pin mappings and timing assumptions before we forget.",
+    "aggregated_eplk": {
+      "ethos": 0.6,
+      "pathos": 0.22,
+      "logos": 0.68,
+      "kairos": 0.58
+    },
+    "explanation": "Maya pushes for documentation to preserve tacit knowledge.",
+    "startTime": 33.11,
+    "endTime": 37.99
+  }
+]

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Story Scroll Viewer</title>
+  <link rel="stylesheet" href="style2.css" />
+</head>
+<body>
+
+  <!-- Data Loader (URL param ?data=xxx.json OR local file) -->
+  <div id="data-loader">
+    <label>JSON URL:</label>
+    <input id="json-url" type="text" placeholder="e.g., data.json or https://example.com/data.json" />
+    <button id="load-url-btn">Load</button>
+    <span style="margin:0 10px;">or</span>
+    <label class="file-label">
+      <input id="json-file" type="file" accept=".json" />
+      Load local JSON
+    </label>
+    <span id="data-status"></span>
+  </div>
+
+  <!-- Intro Splash Screen -->
+  <div id="intro-screen">
+    <h1>Interactive Story Viewer</h1>
+    <p class="scroll-hint">Load a JSON and scroll to begin</p>
+  </div>
+
+  <!-- Dynamic Roster (populated from JSON speakers) -->
+  <div id="roster-top" class="fixed-top"></div>
+  <div id="roster-bottom" class="fixed-bottom"></div>
+
+  <!-- Speech Bubble -->
+  <div id="main-bubble" class="speech-bubble">
+    <div class="speech-tail" id="speech-tail"></div>
+    <div class="bubble-content" id="bubble-text"></div>
+    <div id="bubble-scroll-bar">
+      <div id="bubble-scroll-fill"></div>
+    </div>
+  </div>
+
+  <!-- Timeline on the side -->
+  <div class="timeline" id="timeline"></div>
+
+  <!-- Scroll triggers -->
+  <div id="scroll-markers"></div>
+  <div id="scroll-space"></div>
+
+  <!-- Speaker Info Panel -->
+  <div id="speaker-info-panel">
+    <div class="panel-header">
+      <span id="speaker-name">Speaker</span>
+      <div style="position: absolute; top: 8px; right: 8px;">
+        <button id="minimize-panel" title="Minimize Panel" style="margin-right: 40px;">−</button>
+        <button id="close-panel" title="Close Panel">✖</button>
+      </div>
+      <div class="tabs">
+        <button data-tab="demographics">Demographics</button>
+        <button data-tab="psychographics">Psychographics</button>
+        <button data-tab="environment">Environment</button>
+        <button data-tab="mental">Mental</button>
+      </div>
+    </div>
+    <div id="panel-content-wrapper">
+      <div id="panel-content"></div>
+    </div>
+  </div>
+
+  <!-- Vector Panel -->
+  <div id="vector-panel">
+    <div class="vector-header">
+      <!-- Toggle Button -->
+      <button id="toggle-legends" style="margin: 5px 10px;">Show Legends</button>
+
+      <!-- Title -->
+      <span id="vector-speaker-name">Vector Field</span>
+
+      <!-- Minimize + Close Buttons -->
+      <div>
+        <button id="minimize-vector" title="Minimize Vector">−</button>
+        <button id="close-vector" title="Close Vector">✖</button>
+      </div>
+    </div>
+
+    <!-- Plotly Graph Container -->
+    <div id="vector-container"></div>
+  </div>
+
+  <!-- Legend BELOW the graph panel (hidden by default) -->
+  <div id="legend-box" class="below-graph">
+    <div class="legend-header">Legend</div>
+    <div class="legend-content"></div>
+  </div>
+
+  <div id="turn-indicator">Turn 0</div>
+  <div id="turn-jump-wrapper">
+    <label for="turn-select">Jump to Turn:</label>
+    <select id="turn-select"></select>
+  </div>
+
+  <!-- Narration boxes that scroll with the page -->
+  <div id="narration-layer"></div>
+
+  <script src="https://cdn.plot.ly/plotly-latest.min.js"></script>
+  <script src="script2.js"></script>
+</body>
+</html>

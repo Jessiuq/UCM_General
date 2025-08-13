@@ -1,0 +1,37 @@
+[
+  {
+    "speaker": "Alice",
+    "content": "Hello everyone, welcome to our story.",
+    "turn": 0,
+    "startTime": 0.0,
+    "endTime": 3.41923076923077
+  },
+  {
+    "speaker": "Narrator",
+    "content": "The lights dimmed, and the audience waited in silence.\nA hush fell across the room.",
+    "turn": 1,
+    "startTime": 4.36923076923077,
+    "endTime": 12.685897435897438
+  },
+  {
+    "speaker": "Bob",
+    "content": "It’s time to begin our performance!",
+    "turn": 2,
+    "startTime": 12.835897435897438,
+    "endTime": 16.51666666666667
+  },
+  {
+    "speaker": "Alice",
+    "content": "Let’s take the audience on a journey—step by step.",
+    "turn": 3,
+    "startTime": 16.666666666666668,
+    "endTime": 22.193589743589747
+  },
+  {
+    "speaker": "Narrator",
+    "content": "A soft melody swells; curtains rise. The story begins.",
+    "turn": 4,
+    "startTime": 23.143589743589747,
+    "endTime": 28.243589743589748
+  }
+]

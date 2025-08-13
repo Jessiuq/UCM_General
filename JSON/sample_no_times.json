@@ -1,0 +1,7 @@
+[
+  { "speaker": "Alice", "content": "Hello everyone, welcome to our story." },
+  { "speaker": "Narrator", "content": "The lights dimmed, and the audience waited in silence.\nA hush fell across the room." },
+  { "speaker": "Bob", "content": "It’s time to begin our performance!" },
+  { "speaker": "Alice", "content": "Let’s take the audience on a journey—step by step." },
+  { "speaker": "Narrator", "content": "A soft melody swells; curtains rise. The story begins." }
+]
